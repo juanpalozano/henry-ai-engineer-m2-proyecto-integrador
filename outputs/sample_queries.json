@@ -1,0 +1,77 @@
+[
+  {
+    "user_question": "¿Puedo traer mi propio licor al evento?",
+    "system_answer": "Sí, puedes traer tu propio licor sin ningún recargo. Solo cuéntanos con anticipación para organizarlo bien y que todo fluya el día del evento. Nuestro equipo de bartenders se encarga del servicio, el hielo, los vasos y los mezcladores. La cantidad recomendada es de una botella de aguardiente o ron cada 8 personas adultas, y una botella de vino cada 4 personas para la cena. También podemos asesorarte sobre las cantidades según el perfil de tus invitados.",
+    "chunks_related": [
+      {
+        "chunk_id": 18,
+        "text": "¿Puedo llevar mi propio licor? ¿Tiene algún recargo?\nSí, puedes traer tu propio licor sin ningún recargo. Solo cuéntanos para organizarlo bien y que todo fluya. En este caso, nuestro equipo de bartenders se encarga del servicio, el hielo, los vasos y los mezcladores. Si decides traer licor propio, la cantidad recomendada es de una botella de aguardiente o ron cada 8 personas adultas, y una botella de vino cada 4 personas para la cena.",
+        "similarity_score": 0.93
+      },
+      {
+        "chunk_id": 19,
+        "text": "¿Ofrecen servicio de barra libre?\nSí, ofrecemos paquetes de barra libre con duración de 4, 5 o 6 horas. La barra libre incluye aguardiente, ron, whisky nacional, vinos tintos y blancos, cervezas, y todos los mezcladores y jugos necesarios.",
+        "similarity_score": 0.81
+      },
+      {
+        "chunk_id": 17,
+        "text": "¿Cómo funciona el servicio de bebidas?\nLas bebidas van incluidas en el menú. Agua, gaseosas, jugos... los detalles los definimos juntos según lo que elijas. El servicio de bebidas no alcohólicas incluye agua con y sin gas, refrescos, jugos naturales de temporada y café.",
+        "similarity_score": 0.74
+      }
+    ],
+    "evaluation": {
+      "score": 9,
+      "reason": "Puntaje 9: los tres chunks recuperados son altamente relevantes a la pregunta sobre licor propio. La respuesta usa directamente la información del Chunk 18, incluye detalles prácticos sobre cantidades y menciona el soporte del equipo de bartenders. Podría mejorarse mencionando también la opción de barra libre como alternativa."
+    }
+  },
+  {
+    "user_question": "¿Cuál es la política de cancelación si no puedo asistir?",
+    "system_answer": "Casa La Eleonora maneja la siguiente política de cancelación: si cancelas con más de 60 días de anticipación, se devuelve el 80% del anticipo pagado. Si la cancelación es entre 30 y 60 días antes del evento, se devuelve el 50% del anticipo. Para cancelaciones con menos de 30 días de anticipación, no se devuelve el anticipo. En casos de fuerza mayor debidamente documentados, como emergencias médicas graves o duelos familiares directos, cada situación se evalúa individualmente para encontrar la mejor solución.",
+    "chunks_related": [
+      {
+        "chunk_id": 22,
+        "text": "¿Tiene alguna política de cancelación?\nSí. Para cancelaciones realizadas con más de 60 días de anticipación, se devuelve el 80% del anticipo pagado. Para cancelaciones entre 30 y 60 días antes del evento, se devuelve el 50% del anticipo. Para cancelaciones con menos de 30 días de anticipación, no se devuelve el anticipo. En caso de eventos cancelados por fuerza mayor debidamente documentada (emergencias médicas graves, duelos familiares directos), evaluamos cada caso individualmente.",
+        "similarity_score": 0.95
+      },
+      {
+        "chunk_id": 29,
+        "text": "¿Cuánto es el anticipo para reservar la fecha?\nEl anticipo para reservar la fecha es del 30% del valor total del paquete seleccionado. Este anticipo es deducible del valor total y no tiene ningún cargo adicional. El saldo restante se puede pagar en dos cuotas: 40% un mes antes del evento y el 30% final el día del evento.",
+        "similarity_score": 0.72
+      },
+      {
+        "chunk_id": 21,
+        "text": "¿Cuándo puede empezar el montaje y la decoración?\nEl montaje puede comenzar desde las 8:00 a.m. del día del evento o desde el día anterior si el salón está disponible y el cliente lo reserva con anticipación.",
+        "similarity_score": 0.58
+      }
+    ],
+    "evaluation": {
+      "score": 9,
+      "reason": "Puntaje 9: el Chunk 22 es exactamente el fragmento que responde la pregunta con todos los tramos de cancelación. La respuesta reproduce fielmente la información y agrega contexto sobre fuerza mayor. El Chunk 21 es de relevancia baja pero no contamina la respuesta generada."
+    }
+  },
+  {
+    "user_question": "¿Tienen opciones de menú para personas con alergia al gluten?",
+    "system_answer": "Sí, Casa La Eleonora cuenta con menús certificados sin gluten, preparados en un área separada de la cocina para evitar la contaminación cruzada. Para solicitar esta adaptación, es necesario notificarnos con al menos 10 días de anticipación al evento. Además de la opción sin gluten, también ofrecemos menús vegetarianos, veganos completos con proteína de origen vegetal, y menús especiales para niños. Basta con avisarnos y lo preparamos con gusto.",
+    "chunks_related": [
+      {
+        "chunk_id": 11,
+        "text": "¿Dispone de menús especiales?\nSí. Si necesitas opciones vegetarianas, veganas, sin gluten u otras restricciones dietarias, dinos con tiempo y lo preparamos con gusto. Tenemos experiencia atendiendo eventos con diversidad de necesidades alimentarias. Contamos con menús certificados sin gluten preparados en área separada de la cocina, opciones veganas completas con proteína de origen vegetal, y menús para niños con porciones y preparaciones adaptadas.",
+        "similarity_score": 0.91
+      },
+      {
+        "chunk_id": 10,
+        "text": "¿Es posible adaptar o modificar los menús?\nClaro que sí. Si alguien tiene una alergia, una preferencia o una tradición familiar en la mesa, lo hablamos y lo ajustamos. Para modificaciones específicas por alergias o intolerancias (gluten, lactosa, mariscos, frutos secos), necesitamos saberlo con al menos 10 días de anticipación.",
+        "similarity_score": 0.88
+      },
+      {
+        "chunk_id": 8,
+        "text": "¿Qué tipo de cocina prepara?\nCocina tradicional, típica de la región y de fusión. Algo para cada paladar, y con mucho cariño en cada plato. Nuestros platos fuertes más solicitados incluyen bandeja paisa ejecutiva, lomo al vino tinto, pollo en salsa de maracuyá y opciones vegetarianas como risotto de champiñones y lasaña de verduras.",
+        "similarity_score": 0.69
+      }
+    ],
+    "evaluation": {
+      "score": 10,
+      "reason": "Puntaje 10: los dos primeros chunks son directamente relevantes y responden la pregunta de forma completa. La respuesta integra información de ambos chunks correctamente: menciona el área separada de cocina (del Chunk 11) y el plazo de 10 días de anticipación (del Chunk 10). Respuesta precisa, contextualizada y sin alucinaciones."
+    }
+  }
+]
